@@ -32,8 +32,8 @@ Diplômé d'un **Master Économie de l'entreprise et des marchés, parcours data
 
 ## 💼 Expérience
 
-- **Data Analyst (stage)** — Suez · 2026
-- **Assistant de recherche** — VALLOREM, Université de Tours
+- **Data Analyst (stage)** — Suez, Puteaux · 2026
+- **Assistant de recherche** — VALLOREM, Université de Tours · 2025
 - **Responsable** — McDonald's, Châteaudun · 2019–2024 : management d'équipe, organisation et suivi de l'activité
 
 ## 📫 Contact
