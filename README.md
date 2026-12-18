@@ -1,17 +1,17 @@
-# Bonjour, je suis Thomas Barat 👋
+# Bonjour, je suis Thomas Barat
 
 **Data Analyst / Data Scientist junior** · Tours, France · Ouvert aux opportunités
 
 Diplômé d'un **Master Économie de l'entreprise et des marchés, parcours data science** (Université de Tours, 2026), j'aime transformer des données brutes en analyses solides et en tableaux de bord clairs, utiles à la décision.
 
-## 🔍 Ce que je fais
+## Ce que je fais
 
 - Nettoyage et préparation de données volumineuses
 - Analyse statistique et économétrie appliquée
 - Tableaux de bord et applications de visualisation interactives
 - Restitution des résultats à des publics non techniques
 
-## 🛠️ Outils
+## Outils
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
@@ -21,7 +21,7 @@ Diplômé d'un **Master Économie de l'entreprise et des marchés, parcours data
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## 📂 Projets
+## Projets
 
 | Projet | Description | Outils |
 |---|---|---|
@@ -30,12 +30,12 @@ Diplômé d'un **Master Économie de l'entreprise et des marchés, parcours data
 | **Dashboard Open Data University Challenge** | Conception et déploiement d'un tableau de bord sur données ouvertes dans le cadre du challenge | Python |
 | **Dashboard de suivi multi-joueurs** | Tableau de bord alimenté par Google Sheets, d'abord sous Power BI puis migré en application web Streamlit | Python, Streamlit, Power BI |
 
-## 💼 Expérience
+## Expérience
 
 - **Data Analyst (stage)** — Suez, Puteaux · 2026
 - **Assistant de recherche** — VALLOREM, Université de Tours · 2025
 - **Responsable** — McDonald's, Châteaudun · 2019–2024 : management d'équipe, organisation et suivi de l'activité
 
-## 📫 Contact
+## Contact
 
-✉️ thomas.barat.tb@gmail.com
+ thomas.barat.tb@gmail.com
